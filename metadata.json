@@ -1,0 +1,6 @@
+{
+  "name": "Kedre Tech",
+  "description": "Premium website development and digital solutions platform with a fully-integrated blog and admin content engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
